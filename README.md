@@ -21,7 +21,7 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viveksainathbhange)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vivek-bhange/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vivekbhange2003@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iamvivek1999)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-FF4081?style=for-the-badge&logo=firefox&logoColor=white)](https://vivekbhange.netlify.app/)
@@ -267,7 +267,7 @@ If you're building something interesting — let's talk.
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viveksainathbhange)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vivek-bhange/)
 [![Email](https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vivekbhange2003@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Visit_Portfolio-FF4081?style=for-the-badge&logo=firefox&logoColor=white)](https://vivekbhange.netlify.app/)
 [![Resume](https://img.shields.io/badge/Download_Resume-00C853?style=for-the-badge&logo=readthedocs&logoColor=white)](https://drive.google.com/file/d/1O4yitQ8VMU94GCLGa6MHO9kxQXa4GpHW/view?usp=drive_link)
